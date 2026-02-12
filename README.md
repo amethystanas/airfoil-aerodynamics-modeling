@@ -84,5 +84,5 @@ Our implementation produces a refined airfoil geometry and a pressure map that i
 
 The figure below was generated directly from the pipeline (cubic splines + numerical integration + Bernoulli-based pressure computation) and it showcases aerodynamics fundamental priciples
 
-![Pressure map around the airfoil](figures/pressure_map.png)
+![Pressure map around the airfoil](figures/pressure_map.png)*Pressure map around the airfoil*
 
